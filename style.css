@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+body{
+    background-color: #043873;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    max-width: 1480px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    padding:16px 0
+}
+
+header .container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo{
+    color: white;
+    font-weight: bold;
+    font-size: 28px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 37px;
+    height: 29px;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 97px;
+}
+
+.links{
+    display: flex;
+    gap: 70px;
+}
+
+.links a{
+    color: white;
+    font-size: 18px;
+    font-weight: medium;
+    text-decoration: none;
+}
+
+.buttons{
+    display: flex;
+    gap: 24px;
+}
+
+.yellow-btn{
+    width: 126px;
+    height: 60px;
+    background-color: #FFE492;
+    font-weight:normal;
+    border: none;
+    border-radius: 8px;
+}
+
+.blue-btn{
+    width: 227px;
+    height: 60px;
+    background-color: #4F9CF9;
+    color: white;
+    font-weight:normal;
+    border: none;
+    border-radius: 8px;
+}
+
+.container{
+    max-width: 1480px;
+    margin: 0 auto;
+}
+
+.get-more{
+    height: 800px;
+    align-items: center;
+}
+
+.get-more title{
+    width: 656px;
+}
+
+.get-more_title h2{
+    color: white;
+    font-size: 64px;
+    font-weight: bold;
+    width: 100%;
+}
+
+.get-more_title p{
+    width:100%;
+    color:white;
+    font-size: 18px;
+    margin: 20px 0 60px;
+}
+
+.box{
+    width:824px;
+    height: 529px;
+    background-color: #c4defd;
+}
+
+.get-more .container{
+    display: flex;
+    align-items: center;
+}
+
+.project-management, .work-together{
+    height: 750px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+
+.project-management .container, .work-together .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.pm_text-block, .work-together .text-block{
+    max-width: 672px;
+}
+
+.pm_text-block h2, .work-together .text-block h2{
+    color: black;
+    font-size: 64px;
+    font-weight: bold;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.pm_text-block p, .work-together .text-block p{    
+    width:100%;
+    color:black;
+    font-size: 18px;
+    margin: 20px 0 60px;}
+
+.pm_text-block .heading, .work-together .heading{
+    position: relative;
+}
+.element{
+    position: absolute;
+    bottom: -10px;
+    z-index: 1;    
+}
